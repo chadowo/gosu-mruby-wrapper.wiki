@@ -1,1 +1,1 @@
-Welcome to the gosu-mruby-wrapper wiki!
+Welcome to the gosu-mruby-wrapper wiki! It's a work on progress so expect to see some typos here and there, also some really weird english :).
