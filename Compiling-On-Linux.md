@@ -24,8 +24,6 @@ Then move the generated `libgosu.so` and `ffi/libgosu-ffi.so` to `lib64/`
 
 ## Building MRuby
 
-### Building
-
 Get the source code from the [tags page](https://github.com/mruby/mruby/tags), extract it on the **same directory** where the `gosu` folder from the previous step is, in a way that the directory structure will be like this:
 
 ```console
