@@ -48,7 +48,7 @@ Get the source code from the [tags page](https://github.com/mruby/mruby/tags), e
 │   └── lib64
 │       ├── gosu.lib
 │       └── gosu-ffi.lib
-├── mruby
+└── mruby
 ```
 
 You can use the following MRuby configuration:
@@ -72,7 +72,7 @@ MRuby::Build.new do |conf|
 end
 ```
 
-You can save it as `gosu.rb` in the MRuby `build_config` directory, then we use the `MRUBY_COFIG` environment variable to select our configuration.
+Save it as `gosu.rb` in the MRuby `build_config` directory, then we use the `MRUBY_COFIG` environment variable to select our configuration.
 
 In a MSYS2 console, use the following command to build MRuby:
 
@@ -80,7 +80,7 @@ In a MSYS2 console, use the following command to build MRuby:
 MRUBY_CONFIG=gosu rake
 ```
 
-Remember to run it on the MRuby directory. As the compilation finalizes, you'll get the `libmruby.a` file, in the `build/host/lib/` directory.
+Remember to run it on the root MRuby directory. As the compilation finalizes, you'll get the `libmruby.a` file, in the `build/host/lib/` directory.
 
 ## Building The Wrapper
 
