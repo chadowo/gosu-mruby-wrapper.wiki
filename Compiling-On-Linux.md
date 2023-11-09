@@ -34,7 +34,7 @@ Get the source code from the [tags page](https://github.com/mruby/mruby/tags), e
 │   └── lib64
 │       ├── libgosu.so
 │       └── libgosu-ffi.so
-├── mruby
+└── mruby
 ```
 
 You can use the following MRuby configuration:
