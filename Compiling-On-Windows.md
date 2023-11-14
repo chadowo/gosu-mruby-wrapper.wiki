@@ -34,7 +34,11 @@ mingw-w64-ucrt-x86_64-gcc
 mingw-w64-ucrt-x86_64-dlfcn
 ```
 
-Make sure to install them.
+Install them with the following command:
+
+```console
+pacman -S ruby git make cmake mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-dlfcn
+```
 
 ### Building
 
