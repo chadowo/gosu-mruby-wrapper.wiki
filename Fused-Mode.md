@@ -52,7 +52,7 @@ in `main.rb` you'll kickstart your game and add `src/` to the load path `$: << '
 
 ```ruby
 # main.rb
-$: << 'src'
+$: << 'src/'
 
 require 'game_file1'
 require 'game_file2'
