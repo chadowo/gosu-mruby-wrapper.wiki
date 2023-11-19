@@ -30,8 +30,8 @@ First, your game will need to be adapted to some restrictions:
     load path to load files comfortably. Note that paths that start with "." or ".." are *invalid* and will raise an error.
 3. You can't load `.so` files from within the archive as of yet.
 
-**NOTE**: while `require` and `load` are restricted to the archive only, the file I/O functionality of MRuby is intact. This means
-that you can read and write outside of the archive (but you can't read and write inside the archive as of now).
+**NOTE**: while `require` and `load` are restricted to the archive only, every other functionality regarding files and such is
+left intact (except that you can't do read and write files *in* the archive yet).
 
 ### Adapting Your Game
 
