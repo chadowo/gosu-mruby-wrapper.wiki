@@ -26,13 +26,12 @@ command like `cat`, this way you only need the executable and your assets for yo
 First, your game will need to be adapted to some restrictions:
 1. You need a `main.rb` file, that's your entrypoint and the file that is first run when loading the archive, so make 
     sure it is on the root directory of the archive.
-2. All paths when `requiring` or `loading` are relative to the root of the archive, so you'll probably need to use the
+2. All paths when `requiring` or `loading` are relative to the root of the archive, so you'll need to use the
     load path to load files comfortably. Note that paths that start with "." or ".." are *invalid* and will raise an error.
 3. You can't load `.so` files from within the archive as of yet.
 
-**NOTE**: while `require` and `load` are restricted to the archive only, the I/O functionality of MRuby is intact. This means
-that you can read and write outside of the archive (but you can't read and write inside the archive as of now, I don't even know
-if that would be useful).
+**NOTE**: while `require` and `load` are restricted to the archive only, the file I/O functionality of MRuby is intact. This means
+that you can read and write outside of the archive (but you can't read and write inside the archive as of now).
 
 ### Adapting Your Game
 
