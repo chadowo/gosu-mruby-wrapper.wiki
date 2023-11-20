@@ -36,7 +36,7 @@ left intact (except that you can't do read and write files *in* the archive yet)
 ### Adapting Your Game
 
 As I said before, you'll need to structure your project a determined way for it work correctly when in fused mode, the most straightforward
-that I could think of is like this structure:
+way that I could think of is like this structure:
 
 ```console
 .
