@@ -12,4 +12,4 @@ You can't use *most* CRuby gems on MRuby, and gems that use C-extensions are imp
 
 ### Reduced Feature Set
 
-Not every gem of the Ruby standard library has a MRuby counterpart available, and not all features might be available. I recommend taking a look on the [MRuby mrbgems](https://github.com/mruby/mruby/tree/master/mrbgems) to see what's available by the MRuby developers, and the [gembox](https://github.com/Chadowo/gosu-mruby-wrapper/blob/main/scripts/mruby/gosu.gembox) used in this repository to see what be bundle.
+Not every gem of the Ruby standard library has a MRuby counterpart available, and not all features might be available. I recommend taking a look on the [MRuby mrbgems](https://github.com/mruby/mruby/tree/master/mrbgems) to see what's available by the MRuby developers, and the [gembox](https://github.com/Chadowo/gosu-mruby-wrapper/blob/main/scripts/mruby/gosu.gembox) used in this repository to see what it's bundled.
