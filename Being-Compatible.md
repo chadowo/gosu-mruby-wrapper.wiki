@@ -1,8 +1,10 @@
 ## Contents
 
-1. [The Why](#the-why)
+1. [Why](#the-why)  
+    1. [Gems](#gems)
+    2. [Reduced Feature Set](#reduced-feature-set)
 
-## The Why
+## Why
 
 As you may know, this project uses [MRuby](https://mruby.org/) to run Ruby code, as so, it is subject to the inherent [limitations of MRuby](https://github.com/mruby/mruby/blob/master/doc/limitations.md). Of course this doesn't mean your game needs to be rebuilt from the ground up, but it'll (probably) need some changes to work correctly.
 
