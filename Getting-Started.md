@@ -1,7 +1,10 @@
 ## Contents
 
 1. [Get The Binary](#get-the-binary)
-2. [Executing A Game](#executing-a-game)
+2. [Executing A Game](#executing-a-game)   
+   1. [Command Line](#command-line)
+   2. [Boot File](#boot-file)
+   3. [Embedding](#embedding)
 
 ## Get The Binary
 
