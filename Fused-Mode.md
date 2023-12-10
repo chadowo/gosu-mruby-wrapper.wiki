@@ -30,15 +30,15 @@ First, your game will need to be adapted to some restrictions:
     sure it is on the root directory of the archive.
 2. All paths when `requiring` or `loading` are relative to the root of the archive, so you'll need to use the
     load path to load files comfortably. Note that paths that start with "." or ".." are *invalid* and will raise an error.
-3. You can't load `.so` files from within the archive as of yet.
+3. You can't load `.so` files from within the archive yet.
 
 **NOTE**: while `require` and `load` are restricted to the archive only, every other functionality regarding files and such is
-left intact (except that you can't do read and write files *in* the archive yet).
+left intact (except that you can't read and write to files *in* the archive yet).
 
 ### Adapting Your Game
 
 As I said before, you'll need to structure your project a determined way for it work correctly when in fused mode, the most straightforward
-way that I could think of is like this structure:
+way that I could think of is like this:
 
 ```console
 .
