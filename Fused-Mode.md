@@ -1,7 +1,9 @@
 ## Contents
 
 1. [How Does It Works](#how-does-it-works)
-2. [Usage](#usage)
+2. [Usage](#usage)  
+    1. [Limitations](#limitations)
+    2. [Adapting Your Game](#adapting-your-game)
 
 ## How Does It Works
 
