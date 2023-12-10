@@ -9,18 +9,49 @@ You can get a build from the [releases page](https://github.com/Chadowo/gosu-mru
 
 ## Executing A Game
 
+The next entries will explain the different ways to run your game with this utility, if you want to know
+the pros and cons of each take a lok at the following table:
+
+|              | Standalone | Ruby Code is Hided |
+|--------------|------------|--------------------|
+| Command Line | ~¹         | ✘                  |
+| Boot File    | ✔          | ✘²                 |
+| Embedding    | ✔          | ✔                  |
+
+- **¹**: while the program is fully standalone, the user has to open a terminal to run your game. This can be a deal-breaker
+if your players expect the classic click'n'run functionality of games. In case you intend to launch your game this way, you'll need
+to make custom launchers for each platform (an `.ink` or `.bat` in Windows, `.desktop` or `.sh` on Linux, for example)
+- **²**: a possible workaround is [compiling your Ruby source code to bytecode](https://mruby.org/docs/articles/executing-ruby-code-with-mruby.html#bytecode-mrb) with `mrbc`. It is to note that as of 
+now there aren't any known methods to reverse-engineer the bytecode.
+
 ### Command Line
 
 Call the binary with your game's entry point (generally `main.rb`) as argument:
 
 ```console
-GosuMRuby main.rb
+gosu-mruby main.rb
 ```
 
-In the same way, you can run [mrb](https://mruby.org/docs/articles/executing-ruby-code-with-mruby.html#bytecode-mrb) files too.
+It can run both Ruby and bytecode files.
 
-### Entrypoint File
+### Boot File
 
 **NOTE**: experimental, feel free to [raise an issue](https://github.com/Chadowo/gosu-mruby-wrapper/issues/new) if you have a suggestion.
 
-If there's a file named `entrypoint.rb` in the same directory as the executable, it'll load that automatically, as the name suggests it's your entry point, `require` your game file and setup everything necessary to run your game. The main idea for this way of loading your game is that it'll work like any other game out there, just double-click it and play, unlike the command line approach, where you need to run a command, this one is the most similar experience to a portable game.
+If there's a file named `boot.rb` in the same directory as the executable, it'll load that automatically, this way your users don't have to launch a terminal to run your game, just a click is needed and nothing more.
+
+Normally, your `boot.rb` file will have something like this:
+```ruby
+$: << 'src' # Add the src directory to the load path
+
+require 'main'
+
+# If you start your game loop in main or whatever other file, this isn't needed, however
+# it can be done too here too
+# MyGameWindow.new.show
+```
+
+### Embedding
+
+Also can be called *Fused mode*, this way is more complex than the other two, but admittedly the one with the more pros.
+Take a look at its [wiki page](https://github.com/Chadowo/gosu-mruby-wrapper/wiki/Fused-Mode).
