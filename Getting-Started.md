@@ -5,6 +5,7 @@
    1. [Command Line](#command-line)
    2. [Boot File](#boot-file)
    3. [Embedding](#embedding)
+3. [Packaging](#packaging)
 
 ## Get The Binary
 
@@ -58,3 +59,24 @@ require 'main'
 
 Also can be called *Fused mode*, this way is more complex than the other two, but admittedly the one with the more pros.
 Take a look at its [wiki page](https://github.com/Chadowo/gosu-mruby-wrapper/wiki/Fused-Mode).
+
+## Packaging
+
+### Simple
+
+Once you have setup your project to be executed, you can package it as it is! There's no special thing to, just ZIP your
+game along with the shared libraries (`.dll`s, `.so`s) and distribute it.
+
+### Going Further
+
+You could try to use one of the platform-specific ways of packaging:
+
+- Windows
+    1. MSI: [InnoSetup](https://jrsoftware.org/isinfo.php), [NSIS](https://nsis.sourceforge.io/Main_Page), [Squirrel](https://github.com/Squirrel/Squirrel.Windows) or other installers.
+- Linux
+    1. `.deb`, `.rpm`: I don't really know the specifics of how to make one of this.
+    2. AppImage: [official packaging manual](https://docs.appimage.org/packaging-guide/index.html).
+    3. Flatpak: [official getting started manual](https://docs.flatpak.org/en/latest/getting-started.html).
+
+**WARNING**: not tested, it'll be appreciated if you could contribute a guide if you do manage to package to 
+one of this formats!
