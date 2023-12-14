@@ -1,7 +1,6 @@
 ## Contents
 
 1. [Building Gosu](#building-gosu)
-2. [Building MRuby](#building-mruby)
 3. [Building The Wrapper](#building-the-wrapper)
 4. [Distributing](#distributing)
 
@@ -21,49 +20,6 @@ make
 ```
 
 Then move the generated `libgosu.so` and `ffi/libgosu-ffi.so` to `lib64/`
-
-## Building MRuby
-
-Get the source code from the [tags page](https://github.com/mruby/mruby/tags), extract it on the **same directory** where the `gosu` folder from the previous step is, in a way that the directory structure will be like this:
-
-```console
-.
-├── gosu
-|   ├── ffi
-|   |   └── headers needed for compilation
-│   └── lib64
-│       ├── libgosu.so
-│       └── libgosu-ffi.so
-└── mruby
-```
-
-You can use the following MRuby configuration:
-
-```ruby
-MRuby::Build.new do |conf|
-  conf.toolchain :gcc
-
-  conf.gembox 'default'
-
-  conf.gem github: 'chadowo/mruby-gosu'
-  conf.gem github: 'mattn/mruby-require' # Add require and load functionality to MRuby
-
-  # C compiler settings
-  conf.cc.defines = %w(MRB_USE_DEBUG_HOOK MRB_INT64)
-  conf.cc.flags << '-fpermissive' # Needed for mruby-require
-
-  conf.enable_debug
-  conf.enable_cxx_abi
-end
-```
-
-Save it as `gosu.rb` in the MRuby `build_config` directory, then we use the `MRUBY_COFIG` environment variable to select our configuration:
-
-```console
-MRUBY_CONFIG=gosu rake
-```
-
-Remember to run it on the root MRuby directory. As the compilation finalizes, you'll get the `libmruby.a` file, in the `build/host/lib/` directory.
 
 ## Building The Wrapper
 
