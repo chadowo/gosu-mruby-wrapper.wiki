@@ -1,9 +1,8 @@
 ## Contents
 
 1. [Building Gosu](#building-gosu)
-2. [Building MRuby](#building-mruby)
-3. [Building The Wrapper](#building-the-wrapper)
-4. [Distributing](#distributing)
+2. [Building The Wrapper](#building-the-wrapper)
+3. [Distributing](#distributing)
 
 ## Building Gosu
 
@@ -18,73 +17,6 @@ vcexpress Gosu.sln /p:Configuration=Release
 ```
 
 Once the compilation is done you'll get two files that we'll need later, `Gosu.lib` and `gosu-ffi.lib`. Those files need to be in the `lib64` directory so MRuby can build correctly, the `Gosu.lib` file should be there already, then you'll only need to move the `gosu-ffi.lib` that is in the `windows/x64/Release/` directory. Rename `Gosu.lib` to `gosu.lib` too.
-
-## Building MRuby
-
-### Requirements
-
-You'll need [MSYS2](https://www.msys2.org/) to complete this step. With the following packages:
-
-```console
-ruby
-git
-make
-cmake
-mingw-w64-ucrt-x86_64-gcc
-mingw-w64-ucrt-x86_64-dlfcn
-```
-
-Install them with the following command:
-
-```console
-pacman -S ruby git make cmake mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-dlfcn
-```
-
-### Building
-
-Get the source code from the [tags page](https://github.com/mruby/mruby/tags), extract it on the **same directory** where the `gosu` folder from the previous step is, in a way that the directory structure will be like this:
-
-```console
-.
-├── gosu
-|   ├── ffi
-|   |   └── headers needed for compilation
-│   └── lib64
-│       ├── gosu.lib
-│       └── gosu-ffi.lib
-└── mruby
-```
-
-You can use the following MRuby configuration:
-
-```ruby
-MRuby::Build.new do |conf|
-  conf.toolchain :gcc
-
-  conf.gembox 'default'
-
-  conf.gem github: 'chadowo/mruby-gosu'
-  conf.gem github: 'mattn/mruby-require' # Add require and load functionality to MRuby
-
-  conf.cc.defines << 'MRB_INT64'
-  conf.cc.flags << '-fpermissive' # Needed for mruby-require
-
-  linker.libraries.push('ws2_32')
-
-  conf.enable_debug
-  conf.enable_cxx_abi
-end
-```
-
-Save it as `gosu.rb` in the MRuby `build_config` directory, then we use the `MRUBY_COFIG` environment variable to select our configuration.
-
-In a MSYS2 console, use the following command to build MRuby:
-
-```console
-MRUBY_CONFIG=gosu rake
-```
-
-Remember to run it on the root MRuby directory. As the compilation finalizes, you'll get the `libmruby.a` file, in the `build/host/lib/` directory.
 
 ## Building The Wrapper
 
