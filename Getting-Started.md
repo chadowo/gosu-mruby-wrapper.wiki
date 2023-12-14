@@ -18,14 +18,14 @@ the pros and cons of each take a lok at the following table:
 
 |              | Standalone | Ruby Code is Hided |
 |--------------|------------|--------------------|
-| Command Line | ~¹         | ✘                  |
-| Boot File    | ✔          | ✘²                 |
+| Command Line | ~¹         | ✘²                 |
+| Boot File    | ✔          | ✘³                 |
 | Embedding    | ✔          | ✔                  |
 
 - **¹**: while the program is fully standalone, the user has to open a terminal to run your game. This can be a deal-breaker
 if your players expect the classic click'n'run functionality of games. In case you intend to launch your game this way, you'll need
 to make custom launchers for each platform (an `.ink` or `.bat` in Windows, `.desktop` or `.sh` on Linux, for example)
-- **²**: a possible workaround is [compiling your Ruby source code to bytecode](https://mruby.org/docs/articles/executing-ruby-code-with-mruby.html#bytecode-mrb) with `mrbc`. It is to note that as of 
+- **²** **³**: a possible workaround is [compiling your Ruby source code to bytecode](https://mruby.org/docs/articles/executing-ruby-code-with-mruby.html#bytecode-mrb) with `mrbc`. It is to note that as of 
 now there aren't any known methods to reverse-engineer the bytecode.
 
 ### Command Line
