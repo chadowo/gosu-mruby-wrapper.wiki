@@ -1,8 +1,8 @@
 ## Contents
 
 1. [Building Gosu](#building-gosu)
-3. [Building The Wrapper](#building-the-wrapper)
-4. [Distributing](#distributing)
+2. [Building The Wrapper](#building-the-wrapper)
+3. [Distributing](#distributing)
 
 ## Building Gosu
 
