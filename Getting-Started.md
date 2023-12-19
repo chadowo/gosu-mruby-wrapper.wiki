@@ -6,6 +6,9 @@
    2. [Boot File](#boot-file)
    3. [Embedding](#embedding)
 3. [Packaging](#packaging)
+   1. [Simple](#simple)
+   2. [Going Further](#going-further)
+   3. [Windows Icon](#windows-icon)
 
 ## Get The Binary
 
@@ -65,7 +68,8 @@ Take a look at its [wiki page](https://github.com/Chadowo/gosu-mruby-wrapper/wik
 ### Simple
 
 Once you have setup your project to be executed, you can package it as it is! There's no special thing to, just ZIP your
-game along with the shared libraries (`.dll`s, `.so`s) and distribute it.
+game along with the shared libraries (`.dll`s, `.so`s) and distribute it, make sure to rename the generic name of the executable 
+to one of your liking too.
 
 ### Going Further
 
@@ -80,3 +84,18 @@ You could try to use one of the platform-specific ways of packaging:
 
 **WARNING**: not tested, it'll be appreciated if you could contribute a guide if you do manage to package to 
 one of this formats!
+
+### Windows Icon
+
+The icon of the executable can be changed using [Resource Hacker](https://www.angusj.com/resourcehacker/#download). The steps are the following:
+
+1. Open the executable, and you'll be greeted by this empty screen:
+    ![empty_screen](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/fe3c9969-f0e9-425d-8759-3a4fdc30baa4)
+2. In the **Action** menu, select "Add an Image or Other Binary Resource":
+    ![add_binary_resource](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/9c561fff-3a52-4244-aaad-d036d8ad2a16)
+3. Then in the following screen, click **Select File...** and select your `.ico`:  
+    ![select_file](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/1c28435a-4ac0-4fd6-b657-83960bce256b)
+4. Once you select the icon, the resource type will be `ICONGROUP` automatically, click **Add Resource...**:  
+    ![add_resource](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/56962ec9-2af3-49ce-8e5a-0b3fbbe5a023)
+5. And finally, save:  
+    ![save](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/65f19444-c247-4edc-99da-4be87ac297e9)
