@@ -23,7 +23,7 @@ Then move the generated `libgosu.dylib` and `ffi/libgosu-ffi.dylib` to `lib64/`
 
 ## Building The Wrapper
 
-Get the source code from [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/) and extract it, on the `vendor` directory, create another directory there named `gosu`, as you guessed, the `.dylib` files we built earlier will go there. then proceed to build the project as usual.
+Get the source code from [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/) and extract it, on the `vendor` directory, create another directory there named `gosu`, as you guessed, the `.dylib` files we built earlier will go there. Then proceed to build the project as usual.
 
 ```console
 mkdir build
