@@ -20,11 +20,11 @@ Once the compilation is done you'll get two files that we'll need later, `Gosu.l
 
 ## Building The Wrapper
 
-Get the source code from [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/tag/v0.0.1) and extract it, on the `vendor` directory, under `mruby/` put `libmruby.a`, and create another directory there named `gosu`, as you guessed, the `.lib` files we built earlier will go there. then proceed to create the `build` directory in the source code directory.
-
-On a MSYS2 console under `build/`:
+Get the source code from [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases) and extract it, on the `vendor` directory,  create another directory named `gosu`, as you guessed, the `.lib` files we built earlier will go there. Then proceed to build the project as usual.
 
 ```console
+mkdir build
+cd build
 cmake ..
 make
 ```
