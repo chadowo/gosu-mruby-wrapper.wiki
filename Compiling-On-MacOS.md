@@ -1,16 +1,15 @@
 ## Contents
 
-1. [Building Gosu](#building-gosu)
-2. [Building The Wrapper](#building-the-wrapper)
-3. [Distributing](#distributing)
-
-## Building Gosu
+1. [Requirements](#requirements)
+2. [Building Gosu](#building-gosu)
+3. [Building The Wrapper](#building-the-wrapper)
+4. [Distributing](#distributing)
 
 ### Requirements
 
-[See](https://github.com/gosu/gosu/wiki/Getting-Started-on-OS-X#prerequisites).
+For Gosu, check [this](https://github.com/gosu/gosu/wiki/Getting-Started-on-OS-X#prerequisites) out. You'll also need a working installation of Ruby, Git and CMake.
 
-### Building
+## Building Gosu
 
 Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place, make sure the directory is named `gosu` after the extraction. Create a directory named `build/`, `cd` to it and:
 
