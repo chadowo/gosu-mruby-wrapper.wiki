@@ -1,14 +1,16 @@
 ## Contents
 
-1. [Building Gosu](#building-gosu)
-2. [Building The Wrapper](#building-the-wrapper)
-3. [Distributing](#distributing)
+1. [Requirements](#requirements)
+2. [Building Gosu](#building-gosu)
+3. [Building The Wrapper](#building-the-wrapper)
+4. [Distributing](#distributing)
+
+## Requirements
+
+For Gosu, check [this](https://github.com/gosu/gosu/wiki/Getting-Started-on-Linux#dependencies) out. You'll also need
+a working installation of Ruby, Git and CMake.
 
 ## Building Gosu
-
-### Requirements
-
-[See](https://github.com/gosu/gosu/wiki/Getting-Started-on-Linux#dependencies).
 
 ### Building
 
@@ -23,7 +25,7 @@ Then move the generated `libgosu.so` and `ffi/libgosu-ffi.so` to `lib64/`
 
 ## Building The Wrapper
 
-Get the source code from [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/tag/v0.0.1) and extract it, on the `vendor` directory, under `mruby/` put `libmruby.a`, and create another directory there named `gosu`, as you guessed, the `.so` files we built earlier will go there. then proceed to create the `build` directory in the source code directory, and `cd` to it, then do the following:
+Get the source code from [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/) and extract it, on the `vendor` directory, under `mruby/` put `libmruby.a`, and create another directory there named `gosu`, as you guessed, the `.so` files we built earlier will go there. then proceed to create the `build` directory in the source code directory, and `cd` to it, then do the following:
 
 ```console
 cmake ..
