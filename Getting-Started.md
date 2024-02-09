@@ -89,13 +89,11 @@ one of this formats!
 
 The icon of the executable can be changed using [Resource Hacker](https://www.angusj.com/resourcehacker/#download). The steps are the following:
 
-1. Open the executable, and you'll be greeted by this empty screen:
-    ![empty_screen](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/fe3c9969-f0e9-425d-8759-3a4fdc30baa4)
-2. In the **Action** menu, select "Add an Image or Other Binary Resource":
-    ![add_binary_resource](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/9c561fff-3a52-4244-aaad-d036d8ad2a16)
-3. Then in the following screen, click **Select File...** and select your `.ico`:  
-    ![select_file](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/1c28435a-4ac0-4fd6-b657-83960bce256b)
-4. Once you select the icon, the resource type will be `ICONGROUP` automatically, click **Add Resource...**:  
-    ![add_resource](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/56962ec9-2af3-49ce-8e5a-0b3fbbe5a023)
-5. And finally, save:  
-    ![save](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/65f19444-c247-4edc-99da-4be87ac297e9)
+1. Open the executable, and you'll be greeted by this screen:
+    ![empty screen](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/c582b167-7cde-4e15-861f-6df45bdeb9a8)
+2. Right-click the "Icon" entry and select **Replace Icon ...**:
+    ![select replace icon]https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/25fc8906-069f-4713-822f-f8d3c37b660c)
+3. Then in the following screen, click **Open file with new icon..**:  
+    ![open file](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/49b141a6-4fe3-43d4-99a5-e27960278e90)
+4. Once you select your icon, click **Replace** and save it:  
+    ![save](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/ac5b8697-6c91-4e3e-8411-52815579f891)
