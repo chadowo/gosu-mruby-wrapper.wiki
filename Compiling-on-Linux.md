@@ -12,7 +12,7 @@ a working installation of Ruby, Git and CMake.
 
 ## Building Gosu
 
-Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place. And run the following commands there.
+Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place. And run the following commands there:
 
 ```console
 mkdir build
