@@ -12,7 +12,7 @@ For Gosu, check [this](https://github.com/gosu/gosu/wiki/Getting-Started-on-OS-X
 ## Building Gosu
 
 Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place. And run the 
-following commands there.
+following commands there:
 
 ```console
 mkdir build
@@ -25,7 +25,7 @@ Note the generated `libgosu.dylib` and `ffi/libgosu-ffi.dylib`, we'll need them 
 
 ## Building The Wrapper
 
-Get the source code from the [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/) and extract it, on the `vendor` directory, create another directory named `gosu`, and put both the `.dylibs` and the `ffi` directory of Gosu there. Then proceed to build the project as usual.
+Get the source code from the [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/) and extract it, on the `vendor` directory, create another directory named `gosu`, and put both the `.dylib`s and the `ffi` directory of Gosu there. Then proceed to build the project as usual.
 
 ```console
 mkdir build
