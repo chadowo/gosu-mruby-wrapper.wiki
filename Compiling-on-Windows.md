@@ -7,7 +7,10 @@
 
 ## Requirements
 
+Compilation on Windows is slightly more complex that those of MacOS or Linux, so bear with me.
+
 We'll use [MSYS2](https://www.msys2.org/) for most steps except when building Gosu. In MSYS2, install the following packages:
+
 ```console
 ruby
 git
@@ -20,7 +23,7 @@ mingw-w64-ucrt-x86_64-binutils # Optional, if you want to strip the binary
 
 ## Building Gosu
 
-Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place, make sure the directory is named `gosu` after the extraction. Then build the Visual C++ project under `windows/Gosu.sln`, you can use either `msbuild` or `vcexpress` from the command line to build it:
+Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place. Then build the Visual C++ project under `windows/Gosu.sln`, you can use either `msbuild` or `vcexpress` from the command line to build it:
 
 ```console
 msbuild Gosu.sln /p:Configuration=Release
@@ -30,13 +33,32 @@ or
 vcexpress Gosu.sln /p:Configuration=Release
 ```
 
-Once the compilation is done you'll get two files that we'll need later, `Gosu.lib` and `gosu-ffi.lib`. Those files need to be in the `lib64` directory so MRuby can build correctly, the `Gosu.lib` file should be there already, then you'll only need to move the `gosu-ffi.lib` that is in the `windows/x64/Release/` directory. Rename `Gosu.lib` to `gosu.lib` too.
+Note the generated `Gosu.lib` and `gosu-ffi.lib`, we'll need them later. Oh and rename `Gosu.lib` to `gosu.lib`.
 
 ## Building The Wrapper
 
-Get the source code from [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases) and extract it, on the `vendor` directory,  create another directory named `gosu`, as you guessed, the `.lib` files we built earlier will go there. Then proceed to build the project as usual.
+Get the source code from [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases) and extract it, on the `vendor` directory,  create a directory named `gosu`, then move the `ffi` directory of Gosu there, and make another directory named `lib64`, place the `.lib` files there. Your final directory structure should look like this:
 
-On a MSYS2 console:
+```console
+.
+├── assets
+├── include
+├── scripts
+│   └── mruby
+├── src
+└── vendor
+    ├── gosu
+    │   ├── ffi
+    │   │   └── Various headers needed for compilation...
+    │   └── lib64
+    │       ├── libgosu-ffi.lib
+    │       └── libgosu.lib
+    ├── mruby
+    ├── physfs
+    └── whereami
+```
+
+Then, on a MSYS2 console, run the following:
 
 ```console
 mkdir build
