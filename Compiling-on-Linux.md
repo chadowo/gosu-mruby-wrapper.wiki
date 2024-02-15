@@ -12,20 +12,24 @@ a working installation of Ruby, Git and CMake.
 
 ## Building Gosu
 
-Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place, make sure the directory is named `gosu` after the extraction. Create a directory named `build/`, `cd` to it and:
+Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place. And run the following commands there.
 
 ```console
+mkdir build
+cd build
 cmake ..
 make
 ```
 
-Then move the generated `libgosu.so` and `ffi/libgosu-ffi.so` to `lib64/`
+Note the generated `libgosu.so` and `ffi/libgosu-ffi.so`, we'll need them later.
 
 ## Building The Wrapper
 
-Get the source code from [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/) and extract it, on the `vendor` directory, under `mruby/` put `libmruby.a`, and create another directory there named `gosu`, as you guessed, the `.so` files we built earlier will go there. then proceed to create the `build` directory in the source code directory, and `cd` to it, then do the following:
+Get the source code from the [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/) and extract it, on the `vendor` directory, create another directory there named `gosu`, and put both the `.so`s and the `ffi` directory of Gosu there. Then proceed to build the project as usual.
 
 ```console
+mkdir build
+cd build
 cmake ..
 make
 ```
