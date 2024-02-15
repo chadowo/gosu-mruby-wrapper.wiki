@@ -11,9 +11,12 @@ For Gosu, check [this](https://github.com/gosu/gosu/wiki/Getting-Started-on-OS-X
 
 ## Building Gosu
 
-Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place. Create a directory named `build`, `cd` to it and:
+Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place. And run the 
+following commands there.
 
 ```console
+mkdir build
+cd build
 cmake ..
 make
 ```
