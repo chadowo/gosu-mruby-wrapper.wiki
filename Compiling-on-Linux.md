@@ -25,7 +25,7 @@ Note the generated `libgosu.so` and `ffi/libgosu-ffi.so`, we'll need them later.
 
 ## Building The Wrapper
 
-Get the source code from the [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/) and extract it, on the `vendor` directory, create another directory there named `gosu`, and put both the `.so`s and the `ffi` directory of Gosu there. Then proceed to build the project as usual.
+Get the source code from the [releases page](https://github.com/Chadowo/gosu-mruby-wrapper/releases/) and extract it, on the `vendor` directory, create a directory there named `gosu`, then move the `ffi` directory of Gosu there, and make another directory named `lib64`, place the `.so` files there. Then proceed to build the project as usual.
 
 ```console
 mkdir build
