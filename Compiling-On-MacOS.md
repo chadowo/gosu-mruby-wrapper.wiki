@@ -5,7 +5,7 @@
 3. [Building The Wrapper](#building-the-wrapper)
 4. [Distributing](#distributing)
 
-### Requirements
+## Requirements
 
 For Gosu, check [this](https://github.com/gosu/gosu/wiki/Getting-Started-on-OS-X#prerequisites) out. You'll also need a working installation of Ruby, Git and CMake.
 
