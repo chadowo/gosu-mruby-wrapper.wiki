@@ -61,10 +61,8 @@ Get the source code from [releases page](https://github.com/Chadowo/gosu-mruby-w
 Then, on a MSYS2 console, run the following:
 
 ```console
-mkdir build
-cd build
-cmake ..
-make
+cmake -S . -B build
+cmake --build build
 ```
 
 And that's it!
