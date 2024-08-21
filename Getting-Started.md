@@ -65,8 +65,6 @@ Take a look at its [wiki page](https://github.com/Chadowo/gosu-mruby-wrapper/wik
 
 ## Packaging
 
-### Simple
-
 Once you have setup your project to be executed, you can package it as it is! There's no special thing to, just ZIP your
 game along with the shared libraries (`.dll`s, `.so`s) and distribute it, make sure to rename the generic name of the executable 
 to one of your liking too.
@@ -92,7 +90,7 @@ The icon of the executable can be changed using [Resource Hacker](https://www.an
 1. Open the executable, and you'll be greeted by this screen:
     ![empty screen](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/c582b167-7cde-4e15-861f-6df45bdeb9a8)
 2. Right-click the "Icon" entry and select **Replace Icon ...**:
-    ![select replace icon]https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/25fc8906-069f-4713-822f-f8d3c37b660c)
+    ![select replace icon](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/25fc8906-069f-4713-822f-f8d3c37b660c)
 3. Then in the following screen, click **Open file with new icon..**:  
     ![open file](https://github.com/Chadowo/gosu-mruby-wrapper/assets/83732118/49b141a6-4fe3-43d4-99a5-e27960278e90)
 4. Once you select your icon, click **Replace** and save it:  
