@@ -15,10 +15,8 @@ a working installation of Ruby, Git and CMake.
 Get the source code from the [releases page](https://github.com/gosu/gosu/releases) then extract it on some place. And run the following commands there:
 
 ```console
-mkdir build
-cd build
-cmake ..
-make
+cmake -S . -B build
+cmake --build build
 ```
 
 Note the generated `libgosu.so` and `ffi/libgosu-ffi.so`, we'll need them later.
@@ -49,10 +47,8 @@ Get the source code from the [releases page](https://github.com/Chadowo/gosu-mru
 Then proceed to build the project as usual.
 
 ```console
-mkdir build
-cd build
-cmake ..
-make
+cmake -S . -B build
+cmake --build build
 ```
 
 And that's it!
