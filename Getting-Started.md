@@ -6,9 +6,8 @@
    2. [Boot File](#boot-file)
    3. [Embedding](#embedding)
 3. [Packaging](#packaging)
-   1. [Simple](#simple)
-   2. [Going Further](#going-further)
-   3. [Windows Icon](#windows-icon)
+   1. [Going Further](#going-further)
+   2. [Windows Icon](#windows-icon)
 
 ## Get The Binary
 
