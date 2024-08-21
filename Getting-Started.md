@@ -42,7 +42,8 @@ It can run both Ruby and bytecode files.
 
 ### Boot File
 
-**NOTE**: experimental, feel free to [raise an issue](https://github.com/Chadowo/gosu-mruby-wrapper/issues/new) if you have a suggestion.
+> [!NOTE]
+> Experimental, feel free to [raise an issue](https://github.com/Chadowo/gosu-mruby-wrapper/issues/new) if you have a suggestion.
 
 If there's a file named `boot.rb` in the same directory as the executable, it'll load that automatically, this way your users don't have to launch a terminal to run your game, just a click is needed and nothing more.
 
@@ -79,8 +80,8 @@ You could try to use one of the platform-specific ways of packaging:
     2. AppImage: [official packaging manual](https://docs.appimage.org/packaging-guide/index.html).
     3. Flatpak: [official getting started manual](https://docs.flatpak.org/en/latest/getting-started.html).
 
-**WARNING**: not tested, it'll be appreciated if you could contribute a guide if you do manage to package to 
-one of this formats!
+> [!WARNING]
+> Not tested. If you manage to package your game, I'd appreciate it a lot if you can contribute a guide!
 
 ### Windows Icon
 
